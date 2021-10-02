@@ -17,7 +17,7 @@ Example of a events.json
                 "conditions": [
                     {
                         "trigger": "tame_mob",
-                        "start_method": "StartEvents.js#tameFiveWolves",
+                        "start_method": "StartEvents.js#startTameFiveWolves",
                         "trigger_method": "Events.js#tameFiveWolves"
                     }
                 ]
@@ -30,9 +30,8 @@ Example of a events.json
         "item_reward": ""
     }
 }
-
+```
 Example of a script file 
-
 ```javascript
 function tameFiveWolves(previousValues, globalData, contestantName, uuid, playerName, entityType) {
     if(entityType === "minecraft:wolf") {
