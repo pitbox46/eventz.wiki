@@ -33,7 +33,7 @@ Example of a events.json
 
 Example of a script file 
 
-```js
+```javascript
 function tameFiveWolves(previousValues, globalData, contestantName, uuid, playerName, entityType) {
     if(entityType === "minecraft:wolf") {
         var count = !(previousValues === null) && !isNaN(previousValues.wolfCount) ? previousValues.wolfCount + 1 : 1;
