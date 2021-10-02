@@ -1,0 +1,22 @@
+Main functions or trigger functions fire when the specified trigger is hit. These are the functions that actually determine the event. Each trigger sends a specific set of parameters to the function which can be found [here](https://docs.google.com/spreadsheets/d/1WOazCyE3IVrIw652zg5yj3R8fkxoBAdZVBbpTN-Vdcc/edit?usp=sharing). 
+
+# previousValues
+perviousValues contains the object returned from the previous invocation of the function for this contestant. This means if you
+```javascript
+return {
+   "count": 5
+}
+```
+then you can call previousValues.count and it should be 5 the next time the function is triggered. 
+
+# globalData
+perviousValues contains globalData which is shared among all contestants. globalData can be set by adding it as a member of the return object (which means it will also be a member of previousValues). This means if you
+```javascript
+return {
+   "count": 5,
+   "global_data": {
+      "globalCount": 5
+   }
+}
+```
+then globalData.globalCount will = 5 in the next invocation from any contestant. Meanwhile, previousValues.count = 5 and previousValues.global_data.globalCount = 5. Keep in mind that the global data from previousValues may not be up to date as it only reflects the data from the previous invocation done by the specific contestant. Use the globalData parameter to retrieve shared data. 
