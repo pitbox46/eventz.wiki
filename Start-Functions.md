@@ -1,4 +1,4 @@
-Starting functions have the purpose of providing information to the mod at the start of the condition.
+Starting functions have the purpose of providing information to the mod at the start of the condition. The returned values of start functions will also be sent as a part of global data. You would find it under globalData.start_data
 
 Certain triggers have information that _must_ be passed into them. [This spreadsheet](https://docs.google.com/spreadsheets/d/1WOazCyE3IVrIw652zg5yj3R8fkxoBAdZVBbpTN-Vdcc/edit?usp=sharing) contains all information on what information certain triggers need. 
 
