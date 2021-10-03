@@ -19,4 +19,4 @@ return {
    }
 }
 ```
-then globalData.globalCount will = 5 in the next invocation from any contestant. Meanwhile, previousValues.count = 5 and previousValues.global_data.globalCount = 5. Keep in mind that the global data from previousValues may not be up to date as it only reflects the data from the previous invocation done by the specific contestant. Use the globalData parameter to retrieve shared data. 
+then globalData.globalCount will = 5 in the next invocation from any contestant. Meanwhile, previousValues.count = 5 and previousValues.global_data.globalCount = 5. Keep in mind that the global data from previousValues may not be up to date as it only reflects the data from the previous invocation done by the specific contestant. Use the globalData parameter to retrieve shared data. Furthermore, data returned from the start object will be in global_data.start_data.
