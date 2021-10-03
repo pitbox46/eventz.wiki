@@ -23,8 +23,8 @@ then globalData.globalCount will = 5 in the next invocation from any contestant.
 
 # meta_data
 Meta data contains information that the mod is meant to read and use. **This data is only for the current contestant and is not global**. This includes: 
-*`"completed": (boolean)` Tells the mod if the contestant has passed the condition
-*`"broadcast_message": (String)` Tells the mod to broadcast a message. The mod will automatically delete this element after it is used to avoid the message repeating unexpectedly.
+* `"completed": (boolean)` Tells the mod if the contestant has passed the condition
+* `"broadcast_message": (String)` Tells the mod to broadcast a message. The mod will automatically delete this element after it is used to avoid the message repeating unexpectedly.
 ```javascript
 return {
    "meta_data": {
