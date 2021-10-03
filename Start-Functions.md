@@ -4,7 +4,7 @@ Certain triggers have information that _must_ be passed into them. [This spreads
 
 Along with the trigger specific values, start functions can also include the following properties
 * `"timer": [integer]` This is for timed events. The time should be in _milliseconds_. Once a timed event is over, the main function (not the start function) will be triggered with the property "time_up": true in the globalData parameter. 
-* `"chat_message": [String]` This will send a global message to everyone on the server
+* `"broadcast_message": [String]` This will send a global message to everyone on the server
 
 A few examples of start functions
 ```javascript
