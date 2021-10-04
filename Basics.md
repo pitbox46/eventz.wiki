@@ -17,7 +17,7 @@ Example of a events.json
                 "conditions": [
                     {
                         "trigger": "tame_mob",
-                        "start_method": "StartEvents.js#startTameFiveWolves",
+                        "start_method": "",
                         "trigger_method": "Events.js#tameFiveWolves"
                     }
                 ]
