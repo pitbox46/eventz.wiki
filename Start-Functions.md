@@ -12,7 +12,7 @@ A few examples of start functions
 //Trigger: "random_smelt"
 function startRandomSmeltTest() {
     return {
-        "potential_ingredients": [
+        "potentialIngredients": [
             "minecraft:dark_oak_log",
             "minecraft:sand",
             "minecraft:oak_planks"
@@ -23,7 +23,7 @@ function startRandomSmeltTest() {
 //Trigger: "interface_block"
 function startInterfaceBlockTest() {
     return {
-        "item_input": "minecraft:stone"
+        "itemInput": "minecraft:stone"
     }
 }
 
